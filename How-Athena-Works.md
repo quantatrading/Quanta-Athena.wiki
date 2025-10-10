@@ -48,8 +48,8 @@ Then:
 C = SΦ(d₁) - K·e^(-rT)·Φ(d₂)
 P = K·e^(-rT)·Φ(-d₂) - S·Φ(-d₁)
 
-- **Call ITM Probability:** = Φ(d₂)
-- **Put ITM Probability:** = 1 - Φ(d₂)
+Call ITM Probability: = Φ(d₂)
+Put ITM Probability: = 1 - Φ(d₂)
 
 Athena extends this to estimate expected move and expiry boundaries:
 
