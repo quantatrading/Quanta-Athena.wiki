@@ -4,18 +4,6 @@ Quanta Athena is designed to have very few operational parameters so that it ope
 
 ---
 
-## Pair Name
-
-Before starting Athena, you must define the trading pair.
-
-- **Pair Name (`PAIR_NAME`) - Default: USDT-BTC**  
-  **Purpose:** Defines which pair Athena will trade. Gunbot uses the `BASE-QUOTE` format for consistency across exchanges.  
-  **Impact:** Determines which asset balance grows.  
-  - Example: `USDT-BTC` increases USDT balance.  
-  - Example: `BTC-ETH` increases BTC balance.
-
----
-
 ## Basic Strategy Settings
 
 These parameters define core elements of Athena’s strategy such as trade size, timeframe, and capital limits.
