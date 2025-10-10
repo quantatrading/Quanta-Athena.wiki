@@ -195,7 +195,6 @@ On regime change, it cancels and rebuilds all open orders for consistency.
 
 1. Review [Configuration Settings](https://github.com/quantatrading/Quanta-athena/wiki/Configuration) to understand key parameters.  
 2. Study [Algorithm Metrics](https://github.com/quantatrading/Quanta-athena/wiki/Algorithm-Metrics) for telemetry interpretation.  
-3. Backtest using varied market conditions to confirm expected behaviour.  
-4. Observe verbose output to verify logic and order spacing in real time.
+3. Run in simulation using varied digital assets and market conditions to confirm expected behaviour.  
 
 ---
