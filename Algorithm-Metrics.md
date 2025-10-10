@@ -1,13 +1,20 @@
 # Quanta Athena Algorithm Metrics
 
-This page explains the **sidebar metrics** displayed in the Athena GUI.  
-Each metric includes a short **Purpose** and **Impact** description so traders can understand how to interpret Athena’s live analytical outputs.
+
+The **Quanta Athena Algorithm Metrics** page provides a full overview of the data displayed in the GUI sidebar.  
+These metrics represent real-time telemetry that captures how Athena interprets and adapts within the market environment.
+
+Each value shown in the sidebar reflects a direct component of Athena’s internal state or external analytical layer.  
+Profit metrics measure realised and unrealised returns. Projection metrics translate options-derived probabilities into trading context. Chain metrics provide a transparent readout of the active option chain used for volatility and bias calculations. Operational metrics record system responsiveness, timing precision and data freshness.
+
+Together, these metrics form a comprehensive picture of Athena’s ongoing decisions — showing not only *what* the algorithm is doing but *why* it is doing it.  
+By reviewing these values, traders gain visibility into trade cadence, volatility conditions, structural probabilities and capital performance in one unified display.
 
 ---
 
 ## Profit Metrics
 
-These metrics show realised results, open position performance, and efficiency of capital utilisation.
+These metrics show realised results, open position performance and efficiency of capital utilisation.
 
 ### Realised Profit
 - **Purpose:** Displays the total profit from completed trades after fees.  
@@ -198,5 +205,5 @@ Athena produces all sidebar metrics from live calculations and mark data:
 
 ## Related Pages
 
-- [Configuration Settings](https://github.com/quantatrading/Quanta-athena/wiki/Configuration-Settings)  
-- [Athena Overview](https://github.com/quantatrading/Quanta-athena/wiki)
+- [Configuration Settings](https://github.com/quantatrading/Quanta-Athena/wiki/Configuration)  
+- [Athena Overview](https://github.com/quantatrading/Quanta-Athena/wiki)
