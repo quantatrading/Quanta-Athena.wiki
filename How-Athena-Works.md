@@ -1,7 +1,4 @@
-# How Athena Works
-
-Welcome to Quanta Athena’s inner workings. This guide explains how Athena analyses markets, derives signals and executes trades using live option data, volatility regimes and structural pricing models.  
-The goal is to understand not just what Athena is doing but how and why it makes each decision.
+Welcome to Quanta Athena’s inner workings. This guide explains how Athena analyses markets, derives signals and executes trades using live option data, volatility regimes and structural pricing models. The goal is to understand not just what Athena is doing but how and why it makes each decision.
 
 ---
 
@@ -17,8 +14,7 @@ The digital currency market is the most volatile market in the world, managing y
 
 ## Core Concept: Option-Informed Market Structure
 
-Athena’s foundation is the integration of option chain data into live trading.  
-It continuously analyses the envelopes options expiry and computes real-time structural levels from option prices.  
+Athena’s foundation is the integration of option chain data into live trading. It continuously analyses the envelopes options expiry and computes real-time structural levels from option prices.  
 Where most algorithms react to price action, Athena interprets *probability distributions* derived from implied volatility.
 
 Each cycle, Athena:
@@ -44,25 +40,23 @@ The model uses:
 
 From these inputs Athena computes:
 
-\[
-d_1 = \frac{\ln(S/K) + (r + 0.5\sigma^2)T}{\sigma\sqrt{T}}, \quad d_2 = d_1 - \sigma\sqrt{T}
-\]
+d₁ = [ ln(S/K) + (r + 0.5σ²)T ] / (σ√T)
+d₂ = d₁ - σ√T
 
 Then:
 
-\[
-C = S\Phi(d_1) - K e^{-rT}\Phi(d_2), \quad P = K e^{-rT}\Phi(-d_2) - S\Phi(-d_1)
-\]
+C = SΦ(d₁) - K·e^(-rT)·Φ(d₂)
+P = K·e^(-rT)·Φ(-d₂) - S·Φ(-d₁)
 
-- **Call ITM Probability:** \( \Phi(d_2) \)  
-- **Put ITM Probability:** \( 1 - \Phi(d_2) \)
+- **Call ITM Probability:** = Φ(d₂)
+- **Put ITM Probability:** = 1 - Φ(d₂)
 
 Athena extends this to estimate expected move and expiry boundaries:
 
-- **Call IV Expiry Level:** \( S \cdot e^{\sigma_{call}\sqrt{T}} \)  
-- **Put IV Expiry Level:** \( S \cdot e^{-\sigma_{put}\sqrt{T}} \)  
-- **Upper Straddle:** \( S + (C + P) \)  
-- **Lower Straddle:** \( S - (C + P) \)
+- **Call IV Expiry Level:** = S·e^(σ_call√T)
+- **Put IV Expiry Level:** = S·e^(-σ_put√T)
+- **Upper Straddle:** = S + (C + P)
+- **Lower Straddle:** = S - (C + P)
 
 These derived levels define structural zones that guide target selection and inform volatility-driven spacing.
 
