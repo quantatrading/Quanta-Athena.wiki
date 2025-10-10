@@ -17,7 +17,7 @@ Before you can start using Athena, ensure that you meet the following prerequisi
 If you have the prerequisites in place, you need to obtain an Athena licence. Licenses are currently in pre-ordercan only be purchased through the Gunbot platform. Follow these steps to get started with Athena:
 
 1. **Purchase your license**
-   Head over to https://www.quantatrading.co.uk for licensing information and follow instructions on how to purchase.
+   Head over to the offical site of [Quanta Trading](https://www.quantatrading.co.uk) for licensing information and follow instructions on how to purchase.
 
 3. **Using Your Licence**:
    Once your licence is active, you will have lifetime access to Athena's full capabilities.
