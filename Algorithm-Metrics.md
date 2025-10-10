@@ -28,29 +28,17 @@ These metrics show realised results, open position performance and efficiency of
 - **Purpose:** Combines realised and unrealised profit into a single figure.  
 - **Impact:** Provides an overall snapshot of the pair’s performance.
 
-### Daily Profit per $1,000 (DP1k)
-- **Purpose:** Measures realised profit per day normalised to $1,000 of average capital used.  
-- **Impact:** Allows comparison between pairs or strategies on a like-for-like basis.
-
-### Adjusted Daily Profit per $1,000 (DP1k Adj)
-- **Purpose:** Scales DP1k based on actual average capital deployed.  
-- **Impact:** More accurate reflection of live performance relative to utilised funds.
-
 ### Annualised Return on Capital (ROC)
 - **Purpose:** Annualises realised profit versus the normalised capital window.  
 - **Impact:** Useful for comparing Athena’s performance to other investment returns.
-
-### Monthly Earnings
-- **Purpose:** Projects monthly realised profit from the current DP1k Adj value.  
-- **Impact:** Aids short-term planning and expected cash flow estimation.
 
 ### Earnings to Capital Ratio (ECR)
 - **Purpose:** Shows yearly profit divided by normalised capital.  
 - **Impact:** Indicates the velocity of capital turnover within the strategy.
 
-### Yearly Earnings
-- **Purpose:** Projects yearly profit based on current daily averages.  
-- **Impact:** Helps in long-term forecasting and capital planning.
+### Monthly Earnings
+- **Purpose:** Projects monthly realised profit from the current DP1k Adj value.  
+- **Impact:** Aids short-term planning and expected cash flow estimation.
 
 ---
 
