@@ -7,7 +7,7 @@ These metrics represent real-time telemetry that captures how Athena interprets 
 Each value shown in the sidebar reflects a direct component of Athena’s internal state or external analytical layer.  
 Profit metrics measure realised and unrealised returns. Projection metrics translate options-derived probabilities into trading context. Chain metrics provide a transparent readout of the active option chain used for volatility and bias calculations. Operational metrics record system responsiveness, timing precision and data freshness.
 
-Together, these metrics form a comprehensive picture of Athena’s ongoing decisions — showing not only *what* the algorithm is doing but *why* it is doing it.  
+Together, these metrics form a comprehensive picture of Athena’s ongoing decisions showing not only *what* the algorithm is doing but *why* it is doing it.  
 By reviewing these values, traders gain visibility into trade cadence, volatility conditions, structural probabilities and capital performance in one unified display.
 
 ---
