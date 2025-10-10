@@ -28,7 +28,7 @@ These parameters define core elements of Athena’s strategy such as trade size,
 
 ## Athena Behaviour
 
-These settings define Athena’s trade logic and how it reacts to market conditions.
+These settings define Athena’s order placing logic.
 
 - **Sell High (`SELL_HIGH`) - Default: true**  
   **Purpose:** Places sell orders only when the price is higher than the last sell.  
