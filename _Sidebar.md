@@ -10,10 +10,10 @@
 
 ## Issues & Work In Progress
 - [Raise Issue or Feature](https://github.com/quantatrading/Quanta-Athena/issues)
-- [View Work In Progress](https://github.com/users/quantatrading/projects/2)
+- [View Work In Progress](https://github.com/users/quantatrading/projects/6)
 
 ## FAQ & Terms
-- [General FAQ](https://github.com/quantatrading/Quanta-Athena/wiki/FAQ:-General)
+- [General FAQ](https://github.com/quantatrading/Quanta-Athena/wiki/General-FAQ)
 - [Terms](https://github.com/quantatrading/Quanta-Athena/wiki/Terms)
 
 ## Quanta Trading Algorithms
