@@ -1,5 +1,3 @@
-# Quanta Athena Configuration Settings
-
 Quanta Athena is designed to have very few operational parameters so that it operates effectively with minimal configuration. This document explains each setting available for Athena, describing its **Purpose** and **Impact** so traders can understand how to adapt the algorithm for their style and risk preferences.
 
 ---
