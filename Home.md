@@ -1,4 +1,4 @@
-# About Quanta Athena
+# Quanta Athena: Market Neutral Intelligence for Volatile Markets
 
 In the institutional landscape, success depends on more than execution speed; it requires understanding *structure*.  
 **Quanta Athena** operates within that structure. It quantifies how implied volatility, strike distance and time decay shape the probabilistic distribution of future prices.
@@ -84,5 +84,3 @@ By using real-time option mark data, Black-Scholes probability models and regime
 
 ### *Fortuna Eruditis Favet*  
 *Fortune favours the informed.*
-
-**Quanta Athena: Market Neutral Intelligence for Volatile Markets**
