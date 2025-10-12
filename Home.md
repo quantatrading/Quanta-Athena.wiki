@@ -57,17 +57,12 @@ By using real-time option mark data, Black-Scholes probability models and regime
 
 - **Binance Compatible Pairs** include only pairs which have options trading. At the time of writing (12/10/25) the pairs include
 
-  BNBUSDT
-
-  BTCUSDT
-  
-  DOGEUSDT
-  
-  ETHUSDT
-  
-  SOLUSDT
-  
-  XRPUSDT
+  - BNBUSDT
+  - BTCUSDT
+  - DOGEUSDT 
+  - ETHUSDT
+  - SOLUSDT
+  - XRPUSDT
 
   Pairs can be validated on Binance gui or via their API:
 
