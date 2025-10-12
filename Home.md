@@ -55,14 +55,14 @@ By using real-time option mark data, Black-Scholes probability models and regime
 
 - **Binance Spot** market is the only supported spot market at this time. Additional exchanges will be rolled out in future updates. 
 
-- **Binance Compatible Pairs** include only pairs which have options trading. At the time of writing (12/10/25) the pairs include
+- **Binance Compatible Pairs** include only pairs which have options trading. At the time of writing (12/10/25) the base pairs (USDT, USDC, FDUSD etc) can be traded with Binance quote options: 
 
-  - BNBUSDT
-  - BTCUSDT
-  - DOGEUSDT 
-  - ETHUSDT
-  - SOLUSDT
-  - XRPUSDT
+  - BTC
+  - ETH
+  - BNB
+  - SOL
+  - XRP
+  - DOGE
 
   Pairs can be validated on Binance gui or via their API:
 
