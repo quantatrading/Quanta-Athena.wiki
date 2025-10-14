@@ -24,7 +24,7 @@ If you have the prerequisites in place, you need to obtain an Athena licence. Li
 
 ## Setting Up Athena
 
-Once you have your licence active, setting up Athena involves a few straightforward steps but first ensure you are running at least `Gunbot vX.X.X` which supports the first version of Quanta Athena
+Once you have your licence active, setting up Athena involves a few straightforward steps but first ensure you are running at least `Gunbot v30.6.1` which supports the first version of Quanta Athena
 
 1. **Gunbot User Interface**:
    Navigate to Trading Settings in the Gunbot user interface.
