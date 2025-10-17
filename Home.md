@@ -53,8 +53,6 @@ By using real-time option mark data, Black-Scholes probability models and regime
 
 - **Quanta Athena** is licensed exclusively for deployment on the **Gunbot** automated trading platform.
 
-- **Binance Spot** market is the only supported spot market at this time. Additional exchanges will be rolled out in future updates. 
-
 - **Binance Compatible Pairs** include only pairs which have options trading. At the time of writing (12/10/25) the base pairs (USDT, USDC, FDUSD etc) can be traded with Binance quote options: 
 
   - BTC
